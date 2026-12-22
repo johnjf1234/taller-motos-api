@@ -4,7 +4,6 @@ import com.uisrael.tallermotos.dominio.entidades.Rol;
 
 import jakarta.persistence.*;
 import lombok.Data;
-import lombok.ToString;
 
 @Data
 @Entity

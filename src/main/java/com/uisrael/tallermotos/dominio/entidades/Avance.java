@@ -3,7 +3,7 @@ package com.uisrael.tallermotos.dominio.entidades;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
-// Entidad de dominio: sin Spring ni JPA
+
 public class Avance {
 	private Integer idAvance;
 	private String descripcion;
@@ -14,7 +14,7 @@ public class Avance {
 	private LocalDateTime fecha;
 	private Integer citaId;
 
-	// El técnico reporta el avance: repuesto utilizado (opcional) y foto (opcional)
+	
 	public static Avance crear(Integer citaId, String descripcion, String repuesto, Integer cantidad, BigDecimal costo, String foto) {
 		if (descripcion == null || descripcion.isBlank()) throw new IllegalArgumentException("La descripción del avance es obligatoria");
 		Avance a = new Avance();

@@ -1,7 +1,6 @@
 package com.uisrael.tallermotos.infraestructura.persistencia.adaptadores;
 
 import java.util.List;
-import java.util.Optional;
 
 
 import com.uisrael.tallermotos.dominio.entidades.Avance;

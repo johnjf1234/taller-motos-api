@@ -2,7 +2,7 @@ package com.uisrael.tallermotos.dominio.entidades;
 
 import java.time.LocalDateTime;
 
-// Entidad de dominio: sin Spring ni JPA
+
 public class Cita {
 	private Integer idCita;
 	private String placa;
